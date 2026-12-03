@@ -14,14 +14,15 @@
                 <h1>My Song Journal</h1>
                 <p>Music that scratches the itch</p>
             </div>
+
             <div id="header-buttons">
                 <button id="add-song" class="header-buttons">Add a song</button>
                 <button id="clear-all" class="header-buttons">Clear Journal</button>
             </div>
         </header>
 
-        <div class="messages">
-            <p>messages & notices here</p>
+        <div class="notice" id="notice">
+            <p> </p>
         </div>
 
         <section id="add-song-form" class="add-song-form" hidden>
@@ -60,7 +61,6 @@
                     </div>
                 </fieldset>
             </form>
-
         </section>
 
         <section class="song-journal">
@@ -79,9 +79,11 @@
                          remove button
                          log entry title
                          log entry with remove button
-                         text input box with add log btn-->
+                         text input box with add log btn
+                         -->
+
                     <div class="card">
-                        <input img src="" alt="" class="card-img">
+                        <img src="assets/composition.jpeg" alt="Song image placeholder" class="card-image">
                         <h4>Title</h4>
                         <p>Artist</p>
                         <p>Topic</p>
@@ -93,6 +95,17 @@
                         <textarea placeholder="Add your thoughts about this song..."></textarea>
                         <button class="add-log">Add Log</button>
                     </div>
-                </div>
 
+                   <!-- <template id="card-template">
+                        <div class="card">
+                            <h3 class="card-title"></h3>
+                            <p class="card-artist"></p>
+                            <p class="card-topic"></p>
+
+                            <button class="remove-song">Remove song</button>
+                        </div>
+                    </template>-->
+
+                </div>
             </div>
+        </section>
