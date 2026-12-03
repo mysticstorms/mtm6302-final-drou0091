@@ -10,54 +10,67 @@
 <body>
     <main>
         <header>
-            <div>
+            <div id="header-text">
                 <h1>My Song Journal</h1>
                 <p>Music that scratches the itch</p>
             </div>
-            <button id="add-song">Add a song</button>
-            <button id="clear-all">Clear Journal</button>
+            <div id="header-buttons">
+                <button id="add-song" class="header-buttons">Add a song</button>
+                <button id="clear-all" class="header-buttons">Clear Journal</button>
+            </div>
         </header>
 
-        <div>
+        <div class="messages">
             <p>messages & notices here</p>
         </div>
 
-        <div id="add-song-form" hidden>
+        <section id="add-song-form" class="add-song-form" hidden>
             <form>
                 <fieldset>
-                    <legend>Add a song to your journal</legend>
-                    <label for="song-title">Song title*</label>
-                    <input type="text" id="song-title" name="song-title" required>
+                    <div class="form-fields">
+                        <h3 class="form-title">Add a song to your journal</h3>
+                        <div class="input">
+                            <div class="form-input">
+                                <label for="song-title">Song title*</label>
+                                <input type="text" id="song-title" name="song-title" required>
+                            </div>
 
-                    <label for="song-artist">Artist name*</label>
-                    <input type="text" id="song-artist" name="song-artist" required>
+                            <div class="form-input">
+                                <label for="song-artist">Artist name*</label>
+                                <input type="text" id="song-artist" name="song-artist" required>
+                            </div>
 
-                    <label for="song-topic">What spoke to you?*(Select one)</label>
-                    <select id="song-topic" name="song-topic" required>
-                        <option value="">Select a topic</option>
-                        <option value="lyrics">Lyrics</option>
-                        <option value="vocals">Vocals</option>
-                        <option value="composition">Composition</option>
-                        <option value="instrumentals">Instrumentals</option>
-                        <option value="uniqueness">Uniqueness</option>
-                        <option value="all">All of the above</option>
-                    </select>
-
-                    <button type="button" id="cancel-add-song">Cancel</button>
-                    <button type="submit">Add song</button>
+                            <div class="form-input">
+                                <label for="song-topic">What spoke to you?*(Select one)</label>
+                                <select id="song-topic" name="song-topic" required>
+                                    <option value="">Select a topic</option>
+                                    <option value="lyrics">Lyrics</option>
+                                    <option value="vocals">Vocals</option>
+                                    <option value="composition">Composition</option>
+                                    <option value="instrumentals">Instrumentals</option>
+                                    <option value="uniqueness">Uniqueness</option>
+                                    <option value="all">All of the above</option>
+                                </select>
+                            </div>
+                        </div>
+                    <div class="form-buttons">
+                        <p class="required">*Required fields</p>
+                        <button type="button" id="cancel-add-song" class="header-buttons">Cancel</button>
+                        <button type="submit" class="header-buttons">Add song</button>
+                    </div>
                 </fieldset>
             </form>
 
-        </div>
+        </section>
 
-        <section id="song-journal">
-            <div id="empty state">
+        <section class="song-journal">
+            <div class="empty-state">
                 <h2>Nothing in your journal yet</h2>
                 <p>"Your song journal is empty, select add a song to get started!"</p>
             </div>
 
-            <div id="journal-entries">
-                <div id="cards">
+            <div class="journal-entries">
+                <div class="cards">
                     <!--cards will be added here-->
                     <!-- img
                          title
@@ -67,6 +80,19 @@
                          log entry title
                          log entry with remove button
                          text input box with add log btn-->
+                    <div class="card">
+                        <input img src="" alt="" class="card-img">
+                        <h4>Title</h4>
+                        <p>Artist</p>
+                        <p>Topic</p>
+                        <button class="remove-song">Remove song</button>
+                    </div>
+
+                    <div class="log-entry">
+                        <h5>Log Entry</h5>
+                        <textarea placeholder="Add your thoughts about this song..."></textarea>
+                        <button class="add-log">Add Log</button>
+                    </div>
                 </div>
 
             </div>

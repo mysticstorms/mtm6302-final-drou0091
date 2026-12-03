@@ -1,0 +1,102 @@
+body {
+    background-color: #1f2937;
+    color: #e5e7eb;
+}
+
+header {
+    background-color: #111827;
+    margin-top:1rem;
+    border-radius: 2rem;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    padding-top: 0.5px;
+    padding-bottom: 1rem;
+    line-height: 1rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+fieldset {
+    border: none;
+    outline: none;
+}
+
+.header-text {
+
+}
+
+.header-buttons {
+    background-color: #e5e7eb;
+    color: #111827;
+    border-radius: 3rem;
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+}
+
+.header-buttons:hover {
+    background-color: #111827;
+    color: #e5e7eb;
+}
+
+.messages {
+    background-color: #111827;
+    color: #e5e7eb;
+    padding: 0.5rem 2rem;
+    margin: 1rem 1.5rem;
+    border-radius: 2rem;
+}
+
+.add-song-form {
+    background-color: #111827;
+    color: #e5e7eb;
+    padding: 0rem 2rem 1rem;
+    margin: 0.5rem 1.5rem;
+    border-radius: 2rem;
+    width: fit-content;
+    margin-inline: auto;
+}
+
+.form-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-input {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.input {
+    display: flex;
+    gap: 2rem;
+}
+
+.required {
+    color: rgb(245, 210, 210);
+    font-size: x-small;
+}
+
+.form-buttons {
+    font-weight: bold;
+}
+
+.empty-state {
+    background-color: #111827;
+    color: #e5e7eb;
+    padding: 0.5rem 2rem;
+    margin: 1rem 1.5rem;
+    border-radius: 2rem;
+    text-align: center;
+}
+
+.journal-entries {
+    background-color: #111827;
+    color: #e5e7eb;
+    padding: 0.5rem 2rem;
+    margin: 1rem 1.5rem;
+    border-radius: 2rem;
+}
