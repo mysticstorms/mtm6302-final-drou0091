@@ -1,4 +1,4 @@
-//google fonts montserrat font family
+/*google fonts montserrat font family*/
 .montserrat-<uniquifier> {
   font-family: "Montserrat", sans-serif;
   font-optical-sizing: auto;
@@ -113,8 +113,11 @@ fieldset {
     background-color: #111827;
     color: #e5e7eb;
     padding: 0.5rem 2rem;
-    margin: 1rem 1.5rem;
+    margin: 0.5rem 1rem;
     border-radius: 2rem;
+    display: flex;
+    flex-direction: grid;
+    flex-wrap: wrap;
 }
 
 .cards {
@@ -238,4 +241,32 @@ textarea {
     display: flex;
     flex-direction: row;
     justify-content: space-between;    
+}
+
+
+
+/*Media Queries for responsiveness */
+@media (max-width: 768px) {
+    .input {
+        display: flex;
+        flex-direction: column;
+    }
+
+    header {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .song-journal {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        align-self: center;
+        width: fit-content;
+    }
+
+    .journal-entries {
+        padding: 0.5rem 1rem;
+        margin: 1rem 0.3rem;
+    }
 }
