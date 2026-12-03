@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Song Journal</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -64,7 +67,7 @@
         </section>
 
         <section class="song-journal">
-            <div class="empty-state">
+            <div class="empty-state" hidden>
                 <h2>Nothing in your journal yet</h2>
                 <p>"Your song journal is empty, select add a song to get started!"</p>
             </div>
@@ -84,16 +87,28 @@
 
                     <div class="card">
                         <img src="assets/composition.jpeg" alt="Song image placeholder" class="card-image">
-                        <h4>Title</h4>
-                        <p>Artist</p>
-                        <p>Topic</p>
-                        <button class="remove-song">Remove song</button>
+                        <div class="card-content">
+                            <div class="content-header">
+                                <p class="card-title">Title</p>
+                                <p class="card-artist">Artist</p>
+                                <p class="card-topic">✔ Topic</p>
+                            </div>
+                            <div class="remove-btn">
+                                <button class="remove-song">Delete</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="divider">
+                        <hr>
                     </div>
 
                     <div class="log-entry">
-                        <h5>Log Entry</h5>
-                        <textarea placeholder="Add your thoughts about this song..."></textarea>
-                        <button class="add-log">Add Log</button>
+                        <p class="card-log">Log Entry</p>
+                        <div class="log-input-container">
+                            <textarea class="log-input" placeholder="Add your thoughts about this song..."></textarea>
+                            <button class="add-log">Add Log</button>
+                        </div>
                     </div>
 
                    <!-- <template id="card-template">

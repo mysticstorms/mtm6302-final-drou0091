@@ -1,3 +1,19 @@
+//google fonts montserrat font family
+.montserrat-<uniquifier> {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
 body {
     background-color: #1f2937;
     color: #e5e7eb;
@@ -123,10 +139,103 @@ fieldset {
     font-weight: bold;
 }
 
-card-image {
+.card-image {
     height: auto;
     border-radius: 1rem;
-    align-self: center;
+}
+
+.card-topic {
+    background-color: #e5e7eb;
+    color: #111827;
+    border-radius: 3rem;
+    padding: 0.3rem 0.8rem;
+    border: 1px solid #111827;
+    width: fit-content;
+    font-weight: bold;
+    font-size: 10px;
+
+}
+
+.remove-song {
+    background-color: #e3b6bf;
+    color: #111827;
+    border-radius: 1.5rem;
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+.remove-song:hover {
+    background-color: #111827;
+    color: #e3b6bf;
+}
+
+.card-title {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: -0.5rem;
+}
+
+.add-log {
+    background-color: #e5e7eb;
+    color: #111827;
+    border-radius: 1rem;
+    width: fit-content; 
+    font-weight: bold;
+    font-size: 0.75rem;
+    height: 3rem;
+}
+
+.add-log:hover {
+    background-color: #111827;
+    color: #e5e7eb;
+}
+
+.card-log {
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.log-input {
+    width: 10rem;
+    height: 4rem;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    background-color: #e5e7eb;
+    color: #111827;
+    border: none;
+    resize: none;
+}
+
+.log-input-container {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    width: fit-content;
+    height: fit-content;
     align-items: center;
-    align-content: center;
+    margin-bottom: 0.5rem;
+
+}
+
+.card-image {
+    width: 15rem;
+    height: 10rem;
+    object-fit: cover;
+    border-radius: 1rem;
+    margin-top: 0.5rem;
+}
+
+textarea {
+    font-size: 15px;
+}
+
+.log-entry {
+    margin-top: -1rem;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;    
 }
