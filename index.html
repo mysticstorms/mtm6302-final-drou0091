@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Song Journal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main>
+        <header>
+            <div>
+                <h1>My Song Journal</h1>
+                <p>Music that scratches the itch</p>
+            </div>
+            <button id="add-song">Add a song</button>
+            <button id="clear-all">Clear Journal</button>
+        </header>
+
+        <div>
+            <p>messages & notices here</p>
+        </div>
+
+        <div id="add-song-form" hidden>
+            <form>
+                <fieldset>
+                    <legend>Add a song to your journal</legend>
+                    <label for="song-title">Song title*</label>
+                    <input type="text" id="song-title" name="song-title" required>
+
+                    <label for="song-artist">Artist name*</label>
+                    <input type="text" id="song-artist" name="song-artist" required>
+
+                    <label for="song-topic">What spoke to you?*(Select one)</label>
+                    <select id="song-topic" name="song-topic" required>
+                        <option value="">Select a topic</option>
+                        <option value="lyrics">Lyrics</option>
+                        <option value="vocals">Vocals</option>
+                        <option value="composition">Composition</option>
+                        <option value="instrumentals">Instrumentals</option>
+                        <option value="uniqueness">Uniqueness</option>
+                        <option value="all">All of the above</option>
+                    </select>
+
+                    <button type="button" id="cancel-add-song">Cancel</button>
+                    <button type="submit">Add song</button>
+                </fieldset>
+            </form>
+
+        </div>
+
+        <section id="song-journal">
+            <div id="empty state">
+                <h2>Nothing in your journal yet</h2>
+                <p>"Your song journal is empty, select add a song to get started!"</p>
+            </div>
+
+            <div id="journal-entries">
+                <div id="cards">
+                    <!--cards will be added here-->
+                    <!-- img
+                         title
+                         artist
+                         topic
+                         remove button
+                         log entry title
+                         log entry with remove button
+                         text input box with add log btn-->
+                </div>
+
+            </div>
