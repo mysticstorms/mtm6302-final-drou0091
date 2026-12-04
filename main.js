@@ -145,6 +145,7 @@ function showFeedback(message, type) {
   // 2. Ensure noticeBanner is visible (remove hidden attribute if present).
   // 3. Update the visible text inside noticeBanner to display message.
   // 4. Apply a CSS class based on type ("notice-success" or "notice-error") and set role="alert" for errors or aria-live="polite" for success.
+
 }
 
 /**
@@ -256,7 +257,7 @@ function handleRemoveSong(songId) {
   // 6. Call showFeedback("Your song has been removed.", "success").
 }
 
-/**
+/*
     [PLANNED] F3 — Write a log entry about a song.
     Triggered by: delegated click on .add-log inside journalEntriesContainer.
     @param {string} songId - The unique ID of the parent song.
@@ -327,7 +328,7 @@ function handleClearJournal() {
 
      6. Call renderJournal() to clear all cards and reveal the empty state
 
-     7. Call showFeedback("Journal Cleared.", "success").
+     7. Call showFeedback("Journal Cleared.", "success").*/
 }
 
 
