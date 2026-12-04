@@ -26,7 +26,7 @@ header {
     padding-left: 3rem;
     padding-right: 3rem;
     padding-top: 0.5px;
-    padding-bottom: 1rem;
+    padding-bottom: 0.5rem;
     line-height: 1rem;
     display: flex;
     flex-direction: row;
@@ -39,9 +39,7 @@ fieldset {
     outline: none;
 }
 
-.header-text {
 
-}
 
 .header-buttons {
     background-color: #e5e7eb;
@@ -56,12 +54,13 @@ fieldset {
     color: #e5e7eb;
 }
 
-.messages {
+.notice {
     background-color: #111827;
     color: #e5e7eb;
     padding: 0.5rem 2rem;
     margin: 1rem 1.5rem;
-    border-radius: 2rem;
+    border-radius: 1rem;
+    border: 2px solid #e5e7eb5e;
 }
 
 .add-song-form {
@@ -109,10 +108,14 @@ fieldset {
     text-align: center;
 }
 
+.song-journal {
+    margin: 1rem 0;
+}
+
 .journal-entries {
     background-color: #111827;
     color: #e5e7eb;
-    padding: 0.5rem 2rem;
+    padding: 0.5rem 1rem;
     margin: 0.5rem 1rem;
     border-radius: 2rem;
     display: flex;
@@ -131,8 +134,8 @@ fieldset {
     width: fit-content;
     background-color: #111827;
     color: #e5e7eb;
-    padding: 0.5rem 2rem;
-    margin: 1rem 1.5rem;
+    padding: 1rem 2rem;
+    margin: 1.5rem 1rem;
     border-radius: 2rem;
     border: 1px solid #e5e7eb;
 }

@@ -25,7 +25,12 @@
         </header>
 
         <div class="notice" id="notice">
-            <p> </p>
+            <p>Placeholder notice</p>
+            <p hidden>You must fill out all elements of the song in order to enter it to your journal.</p>
+            <p hidden>Your song has been added.</p>
+            <p hidden>Your log entry has been added."</p>
+            <p hidden>Your log entry has been removed.</p>
+            <p hidden>Journal cleared.</p>
         </div>
 
         <section id="add-song-form" class="add-song-form">
@@ -67,61 +72,35 @@
         </section>
 
         <section class="song-journal">
-            <div class="empty-state" >
-                <h2>Nothing in your journal yet</h2>
-                <p>"Your song journal is empty, select add a song to get started!"</p>
+            <div class="empty-state" hidden>
+               <div class="empty"> 
+                    <h2>Nothing in your journal yet</h2>
+                    <p>"Your song journal is empty, select add a song to get started!"</p>
+                </div>
+                <div class="loading" hidden>
+                    <p>Loading your song journal...</p>
+                </div>
             </div>
 
             <div class="journal-entries">
-                <div class="cards">
-                    <!--cards will be added here-->
-                    <!-- img
-                         title
-                         artist
-                         topic
-                         remove button
-                         log entry title
-                         log entry with remove button
-                         text input box with add log btn
-                         -->
+                <!--cards will be added here-->
+                <!-- img
+                     title
+                     artist
+                     topic
+                     remove button
+                     log entry title
+                     log entry with remove button                         text input box with add log btn
+                     -->
 
-                         <!-- <template id="card-template">
-                        <div class="card">
-                            <h3 class="card-title"></h3>
-                            <p class="card-artist"></p>
-                            <p class="card-topic"></p>
-
-                            <button class="remove-song">Remove song</button>
-                        </div>
-                        </template>-->
-
+                <!-- <template id="card-template">
                     <div class="card">
-                        <img src="assets/composition.jpeg" alt="Song image placeholder" class="card-image">
-                        <div class="card-content">
-                            <div class="content-header">
-                                <p class="card-title">Title</p>
-                                <p class="card-artist">Artist</p>
-                                <p class="card-topic">✔ Topic</p>
-                            </div>
-                            <div class="remove-btn">
-                                <button class="remove-song">Delete</button>
-                            </div>
-                        </div>
+                        <h3 class="card-title"></h3>                        
+                        <p class="card-artist"></p>
+                        <p class="card-topic"></p>
+                        <button class="remove-song">Remove song</button>
                     </div>
-
-                    <div class="divider">
-                        <hr>
-                    </div>
-
-                    <div class="log-entry">
-                        <p class="card-log">Log Entry</p>
-                        <div class="log-input-container">
-                            <textarea class="log-input" placeholder="Add your thoughts about this song..."></textarea>
-                            <button class="add-log">Add Log</button>
-                        </div>
-                    </div>
-                </div>
-
+                </template>-->
                 <div class="cards">
                     <div class="card">
                         <img src="assets/composition.jpeg" alt="Song image placeholder" class="card-image">
@@ -152,7 +131,7 @@
 
                 <div class="cards">
                     <div class="card">
-                        <img src="assets/composition.jpeg" alt="Song image placeholder" class="card-image">
+                        <img src="assets/vocals.jpeg" alt="Song image placeholder" class="card-image">
                         <div class="card-content">
                             <div class="content-header">
                                 <p class="card-title">Title</p>
@@ -180,7 +159,7 @@
 
                 <div class="cards">
                     <div class="card">
-                        <img src="assets/composition.jpeg" alt="Song image placeholder" class="card-image">
+                        <img src="assets/lyrics.jpeg" alt="Song image placeholder" class="card-image">
                         <div class="card-content">
                             <div class="content-header">
                                 <p class="card-title">Title</p>
@@ -208,7 +187,35 @@
 
                 <div class="cards">
                     <div class="card">
-                        <img src="assets/composition.jpeg" alt="Song image placeholder" class="card-image">
+                        <img src="assets/instrumental.jpeg" alt="Song image placeholder" class="card-image">
+                        <div class="card-content">
+                            <div class="content-header">
+                                <p class="card-title">Title</p>
+                                <p class="card-artist">Artist</p>
+                                <p class="card-topic">✔ Topic</p>
+                            </div>
+                            <div class="remove-btn">
+                                <button class="remove-song">Delete</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="divider">
+                        <hr>
+                    </div>
+
+                    <div class="log-entry">
+                        <p class="card-log">Log Entry</p>
+                        <div class="log-input-container">
+                            <textarea class="log-input" placeholder="Add your thoughts about this song..."></textarea>
+                            <button class="add-log">Add Log</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cards">
+                    <div class="card">
+                        <img src="assets/all.jpeg" alt="Song image placeholder" class="card-image">
                         <div class="card-content">
                             <div class="content-header">
                                 <p class="card-title">Title</p>
@@ -236,3 +243,6 @@
 
             </div>
         </section>
+    </main>
+    <script src="main.js"></script>
+</body>
